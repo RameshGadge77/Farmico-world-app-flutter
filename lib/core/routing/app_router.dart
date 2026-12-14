@@ -7,7 +7,7 @@ import '../../features/landing/presentation/landing_shell.dart';
 import 'app_route_names.dart';
 
 final router = GoRouter(
-  initialLocation: AppRoutes.login,
+  initialLocation: "/home",
   routes: [
     GoRoute(
       path: AppRoutes.account,
